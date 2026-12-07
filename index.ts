@@ -7,6 +7,10 @@ app.get('/', (req, res) => {
   res.send('Hello ')
 });
 
+app.get('/users/:id', (req, res) => {
+  res.send(`User Id is ${req.params.id}.Name is ${req.query.name}.Age is ${req.query.age}`);
+});
+
 app.listen(PORT, () => {
   console.log('サーバーが起動しました')
 });
